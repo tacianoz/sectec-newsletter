@@ -1,13 +1,13 @@
-# Issues Archive
+# Arquivo de edições (issues)
 
-Each issue lives in a numbered subfolder with three files:
+Cada edição fica em uma subpasta numerada com três arquivos:
 
 ```
 issues/
 └── 001/
-    ├── issue.json   # Source data — reload in the editor
-    ├── issue.eml    # Email file as sent
-    └── issue.pdf    # Archival PDF rendering
+    ├── issue.json   # Fonte — recarrega no editor
+    ├── issue.eml    # E-mail enviado (Outlook)
+    └── issue.pdf    # PDF para arquivo
 ```
 
-To start the next issue, copy the most recent `issue.json` into the editor via the **"Carregar"** button, update fields, and re-export.
+Para começar a próxima edição, carregue o `issue.json` mais recente no editor via o botão **Carregar**, atualize os campos e re-exporte.

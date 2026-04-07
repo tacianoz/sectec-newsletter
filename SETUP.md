@@ -1,52 +1,104 @@
-# Setup — first-time push to GitHub
+# Setup (primeira vez)
 
-The remote repository has already been created at:
+O repositório remoto já foi criado em:
 **`git@github.com:tacianoz/sectec-newsletter.git`**
 
-To initialise the local repo and push everything for the first time:
+Este guia é só para o primeiro push. Depois disso, o uso mensal fica descrito em `WORKFLOW.md`.
+
+---
+
+## Primeiro push para o GitHub
 
 ```bash
-# 1. Go into the project folder
+# 1) Entre na pasta do projeto
 cd path/to/sectec-newsletter
 
-# 2. Initialise git
+# 2) Inicialize o git (se ainda não estiver inicializado)
 git init
 git branch -M main
 
-# 3. Add the remote
+# 3) Adicione o remoto
 git remote add origin git@github.com:tacianoz/sectec-newsletter.git
 
-# 4. Stage and commit everything
+# 4) Adicione e faça o primeiro commit
 git add .
 git commit -m "Initial commit — newsletter editor, contacts, structure"
 
-# 5. Push
+# 5) Push
 git push -u origin main
 ```
 
-If the remote already has a commit (e.g., a default README created by GitHub), you'll need to pull first with allow-unrelated-histories:
+Se o remoto já tiver um commit (por exemplo, um README padrão criado pelo GitHub), faça um pull antes:
 
 ```bash
 git pull origin main --allow-unrelated-histories
-# resolve any conflicts (likely just the auto-generated README)
+# resolva conflitos (provavelmente só no README auto-gerado)
 git push -u origin main
 ```
 
-After this initial setup, the monthly workflow is just:
+---
+
+## Depois do setup
+
+Após produzir uma edição (#00X):
 
 ```bash
-# After producing issue #00X
 git add issues/00X/
 git commit -m "Issue #00X — [Month Year]"
 git push
 ```
 
-And, when processing unsubscribes:
+**Importante (privacidade):** a lista real de contatos **não é versionada** neste repositório. Não há commits de contatos.
+
+Se quiser, você pode apagar este `SETUP.md` depois do primeiro push bem-sucedido.
+
+# Setup — primeiro push para o GitHub
+
+O repositório remoto já foi criado em:
+**`git@github.com:tacianoz/sectec-newsletter.git`**
+
+Para inicializar o repositório local e fazer o primeiro push:
 
 ```bash
-git add contacts/contacts.xlsx
-git commit -m "Update contact list"
+# 1) Entre na pasta do projeto
+cd path/to/sectec-newsletter
+
+# 2) Inicialize o git
+git init
+git branch -M main
+
+# 3) Adicione o remoto
+git remote add origin git@github.com:tacianoz/sectec-newsletter.git
+
+# 4) Adicione e faça o primeiro commit
+git add .
+git commit -m "Initial commit — newsletter editor, contacts, structure"
+
+# 5) Push
+git push -u origin main
+```
+
+Se o remoto já tiver um commit (por exemplo, um README padrão criado pelo GitHub), faça um pull primeiro com `--allow-unrelated-histories`:
+
+```bash
+git pull origin main --allow-unrelated-histories
+# resolva conflitos (provavelmente só no README auto-gerado)
+git push -u origin main
+```
+
+Depois desse setup inicial, o fluxo mensal é só:
+
+```bash
+# Depois de produzir a edição #00X
+git add issues/00X/
+git commit -m "Issue #00X — [Month Year]"
 git push
 ```
 
-That's it. You can delete this `SETUP.md` file after the first successful push.
+E, ao processar descadastros (unsubscribe):
+
+```bash
+# Contact list is not versioned (personal data). No git commit needed.
+```
+
+Pronto. Se quiser, você pode apagar este `SETUP.md` depois do primeiro push bem-sucedido.

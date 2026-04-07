@@ -1,9 +1,7 @@
-# Assets
+# Assets (recursos visuais)
 
-Shared visual assets for the newsletter.
+Recursos visuais compartilhados da newsletter.
 
-| File | Description | Used in |
-|---|---|---|
-| `logo-pdi-transparent.png` | PDI (Programa Diplomacia da Inovação) logo, transparent background, white text on dark | Footer (currently disabled) |
+Esta pasta é opcional e pode conter arquivos locais de apoio (ex.: versões para arquivo, rascunhos e edição offline).
 
-The embassy logo and PDI logo used in sent emails are referenced from `gov.br` URLs (see main `README.md`). The files in this folder are local copies for archival and offline editing purposes.
+As logos usadas **no envio** (Embaixada e PDI) são referenciadas por URLs oficiais do `gov.br` (veja o `README.md` principal), para melhorar a renderização no Outlook.

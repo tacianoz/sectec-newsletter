@@ -27,6 +27,9 @@ $RECYCLE.BIN/
 ~$*.docx
 ~$*.pptx
 
+# Contacts (do not version personal data)
+contacts/contacts.xlsx
+
 # Local drafts and scratch
 drafts/
 *.draft.json

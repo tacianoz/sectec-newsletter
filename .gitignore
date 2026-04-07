@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# Temporary editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Office lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# Local drafts and scratch
+drafts/
+*.draft.json
+scratch.*
+
+# Environment / secrets (just in case)
+.env
+.env.local
+*.key

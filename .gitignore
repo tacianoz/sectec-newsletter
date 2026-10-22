@@ -39,3 +39,7 @@ scratch.*
 .env
 .env.local
 *.key
+
+# Internal story notes kept next to each issue
+issues/**/ideas.txt
+issues/**/ideias.txt

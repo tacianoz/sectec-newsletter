@@ -26,12 +26,12 @@ Reserve ~90 minutos em um dia fixo a cada mês (sugestão: primeira terça-feira
 ### 2.1 Abrir o editor
 
 1. Abra `editor/index.html` no Chrome ou Edge
-2. Clique em **Carregar** e selecione `issues/00X/issue.json` do mês anterior
-3. Atualize o número da edição e a data no topo
+2. Clique em **Carregar** e selecione `issues/AAAA-MM/AAAA-MM-sectec-newsletter.json` do mês anterior
+3. Crie a pasta `issues/AAAA-MM/` do novo mês e atualize "Mês e ano" na seção **Cabeçalho**
 
 ### 2.2 Escrever cada seção
 
-Trabalhe de cima para baixo no editor, mas a ordem recomendada de escrita é:
+No editor (e na newsletter) a ordem é Editor's Note → The Big Picture → Through a Brazilian Lens → From Brazil → Upcoming. A ordem recomendada de escrita é outra:
 
 1. **From Brazil** primeiro (concreto, mais fácil de rascunhar a partir das notas)
 2. **The Big Picture** (o item âncora do mês)
@@ -72,22 +72,22 @@ Itens que costumam falhar:
 
 ### 3.1 Salvar a fonte
 
-Clique em **Salvar JSON** e salve como `issues/00X/issue.json`. Esse é o seu “arquivo-fonte” — no próximo mês você recarrega e reaproveita a estrutura.
+Clique em **Salvar JSON** e salve em `issues/AAAA-MM/`. O nome (`AAAA-MM-sectec-newsletter.json`) é gerado automaticamente. Esse é o arquivo-fonte: inclui textos, fotos e as Configurações do Posto, e no próximo mês você o recarrega.
 
 ### 3.2 Gerar o e-mail
 
-Clique em **Baixar .eml (Outlook)**. Um arquivo `newsletter_issue_00X.eml` será baixado. Mova para `issues/00X/issue.eml`.
+Clique em **Baixar .eml (Outlook)** para gerar o rascunho de envio. Clique também em **Baixar .htm** e guarde o arquivo em `issues/AAAA-MM/` como registro da versão enviada.
 
 ### 3.3 Gerar o PDF de arquivo
 
-Clique em **Exportar PDF**. No diálogo de impressão, escolha “Salvar como PDF”. Salve como `issues/00X/issue.pdf`.
+Opcional: clique em **Exportar PDF** e, no diálogo de impressão, escolha “Salvar como PDF”.
 
 ### 3.4 Enviar
 
 1. Dê duplo-clique no `.eml`. Ele abre no Outlook como rascunho.
 2. Abra sua lista local de contatos (a partir de `contacts/contacts.template.csv`), selecione a coluna de e-mails inteira e copie.
 3. No rascunho do Outlook, cole no campo **BCC** (nunca To, nunca CC).
-4. Defina o assunto. Sugestão: *"This Month in Brazilian Science, Tech & Innovation — Issue #00X"*.
+4. Defina o assunto. Sugestão: *"This Month in Brazilian Science, Tech & Innovation — [Month Year]"*.
 5. **Importante**: se a lista tiver mais de 100 destinatários, envie em lotes de ~80. Outlook/servidores corporativos costumam limitar envios maiores.
 6. Envie.
 
@@ -95,8 +95,8 @@ Clique em **Exportar PDF**. No diálogo de impressão, escolha “Salvar como PD
 
 ```bash
 cd sectec-newsletter
-git add issues/00X/
-git commit -m "Issue #00X — [Month Year]"
+git add issues/AAAA-MM/
+git commit -m "Edição [Month Year]"
 git push
 ```
 
